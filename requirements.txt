@@ -1,0 +1,9 @@
+PySide6>=6.6
+numpy
+pandas
+sounddevice
+soundfile
+openai-whisper
+pyannote.audio>=3.1
+torch
+torchaudio
